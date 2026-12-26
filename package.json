@@ -1,0 +1,16 @@
+{
+  "name": "soc-triage-agent",
+  "version": "0.1.0",
+  "description": "Explainable, rule-based SOC triage agent: auditable routing, MITRE-mapped workflows, refusal policy, human in the loop.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Cyberjay",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node examples/demo.mjs"
+  }
+}
